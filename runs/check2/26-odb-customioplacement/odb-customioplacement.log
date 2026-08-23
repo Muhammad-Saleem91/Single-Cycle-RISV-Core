@@ -1,0 +1,41 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: topmodule
+Block boundaries: 0 0 380000 380000
+Horizontal Tracks Origin: 340, Count: 559, Step: 680
+Vertical Tracks Origin: 230, Count: 826, Step: 460
+Placement details for the N side
+Virtual pin count:  0
+Actual pin count:  8
+Total pin count:  8
+Tracks count:  826
+Tracks per pin:  103
+Used tracks count:  722
+Unused track count:  104
+Starting track index:  52
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  18
+Total pin count:  18
+Tracks count:  280
+Tracks per pin:  15
+Used tracks count:  256
+Unused track count:  24
+Starting track index:  12
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  1
+Total pin count:  1
+Tracks count:  280
+Tracks per pin:  280
+Used tracks count:  1
+Unused track count:  279
+Starting track index:  139
+Placement details for the S side
+Virtual pin count:  0
+Actual pin count:  8
+Total pin count:  8
+Tracks count:  826
+Tracks per pin:  103
+Used tracks count:  722
+Unused track count:  104
+Starting track index:  52

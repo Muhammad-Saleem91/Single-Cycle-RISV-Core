@@ -1,0 +1,84 @@
+%Warning-WIDTHTRUNC: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:25:25: Bit extraction of array[15:0] requires 4 bit index, not 12 bits.
+                                                                                     : ... note: In instance 'topmodule.u_wm0.u_dm'
+   25 |                 data_mem[mem_addr][7:0]<= data_mem_i[7:0];
+      |                         ^
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.044
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:29:25: Bit extraction of array[15:0] requires 4 bit index, not 12 bits.
+                                                                                     : ... note: In instance 'topmodule.u_wm0.u_dm'
+   29 |                 data_mem[mem_addr][15:8]<= data_mem_i[15:8];
+      |                         ^
+%Warning-WIDTHTRUNC: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:32:25: Bit extraction of array[15:0] requires 4 bit index, not 12 bits.
+                                                                                     : ... note: In instance 'topmodule.u_wm0.u_dm'
+   32 |                 data_mem[mem_addr][23:16]<= data_mem_i[23:16];
+      |                         ^
+%Warning-WIDTHTRUNC: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:35:25: Bit extraction of array[15:0] requires 4 bit index, not 12 bits.
+                                                                                     : ... note: In instance 'topmodule.u_wm0.u_dm'
+   35 |                 data_mem[mem_addr][31:24]<= data_mem_i[31:24];
+      |                         ^
+%Warning-WIDTHTRUNC: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:40:27: Bit extraction of array[15:0] requires 4 bit index, not 12 bits.
+                                                                                     : ... note: In instance 'topmodule.u_wm0.u_dm'
+   40 |      data_mem_o = data_mem[mem_addr];
+      |                           ^
+%Warning-WIDTHEXPAND: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/WRAPPER_MEM.v:120:9: Input port connection 'mem_addr' expects 12 bits on the pin connection, but pin connection's SEL generates 4 bits.
+                                                                                         : ... note: In instance 'topmodule.u_wm0'
+  120 |        .mem_addr  (              mem_addr[5:2]),
+      |         ^~~~~~~~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.044
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/CONTROL_UNIT.v:126:8: Operator ASSIGN expects 32 bits on the Assign RHS, but Assign RHS's COND generates 40 bits.
+                                                                                         : ... note: In instance 'topmodule.u_cu'
+  126 |     imm=instruction[31] ? {19'b1,instruction[31],instruction[19:12],instruction[20],instruction[30:21],1'b0} :{19'b0,instruction[31],instruction[19:12],instruction[20],instruction[30:21],1'b0};
+      |        ^
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/TOPMODULE.v:25:32: Signal is not driven, nor used: 'data_mem_o'
+                                                                                        : ... note: In instance 'topmodule'
+   25 |   wire[31:0]                   data_mem_o;
+      |                                ^~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.044
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/TOPMODULE.v:28:34: Signal is not used: 'store_op'
+                                                                                        : ... note: In instance 'topmodule'
+   28 |   wire[3:0]                      store_op;
+      |                                  ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/TOPMODULE.v:33:29: Signal is not used: 'wrapper_mem_o_for_data_mem_i'
+                                                                                        : ... note: In instance 'topmodule'
+   33 |   wire[31:0]                wrapper_mem_o_for_data_mem_i;
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/INSTR_MEM.v:9:32: Signal is not used: 'clk'
+                                                                                       : ... note: In instance 'topmodule.u_ir0'
+    9 |     input wire                 clk;
+      |                                ^~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/PC.v:22:31: Bits of signal are not used: 'result'[31:1]
+                                                                                 : ... note: In instance 'topmodule.u_pc'
+   22 |     input wire [31:0]         result;
+      |                               ^~~~~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/WRAPPER_MEM.v:12:36: Bits of signal are not used: 'instruction'[31:15,11:0]
+                                                                                          : ... note: In instance 'topmodule.u_wm0'
+   12 |  input wire [31:0]                 instruction;
+      |                                    ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/WRAPPER_MEM.v:13:39: Bits of signal are not used: 'mem_addr'[13:6]
+                                                                                          : ... note: In instance 'topmodule.u_wm0'
+   13 |  input wire [13:0]                    mem_addr; 
+      |                                       ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:14:23: Bits of signal are not used: 'mem_addr'[11:4]
+                                                                                       : ... note: In instance 'topmodule.u_wm0.u_dm'
+   14 |     input wire[11:0]  mem_addr;
+      |                       ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/DATA_MEM.v:12:23: Signal is not used: 'mem_read'
+                                                                                       : ... note: In instance 'topmodule.u_wm0.u_dm'
+   12 |     input wire        mem_read;
+      |                       ^~~~~~~~
+%Warning-CASEINCOMPLETE: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/WRAPPER_MEM.v:49:12: Case values incompletely covered (example pattern 0x3)
+   49 |            case(mem_addr[1:0])
+      |            ^~~~
+                         ... For warning description see https://verilator.org/warn/CASEINCOMPLETE?v=5.044
+                         ... Use "/* verilator lint_off CASEINCOMPLETE */" and lint_on around source to disable this message.
+%Warning-CASEINCOMPLETE: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/WRAPPER_MEM.v:82:12: Case values incompletely covered (example pattern 0x3)
+   82 |            case(mem_addr[1:0])
+      |            ^~~~
+%Warning-CASEINCOMPLETE: /home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/WRAPPER_MEM.v:107:10: Case values incompletely covered (example pattern 0x3)
+  107 |          case(mem_addr[1:0])
+      |          ^~~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.044 2026-01-01 rev v5.040
+- Verilator: Built from 1.751 MB sources in 455 modules, into 0.127 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.091 s (elab=0.018, cvt=0.028, bld=0.000); cpu 0.090 s on 1 threads; alloced 28.707 MB

@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check2/tmp/c356246ac69e4c5c947f56dcbd1ded4e.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check2/tmp/c356246ac69e4c5c947f56dcbd1ded4e.bb.v"

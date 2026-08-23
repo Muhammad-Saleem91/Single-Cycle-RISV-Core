@@ -1,0 +1,1347 @@
+19 Lint warnings found.
+[IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[PDN-0239] Ring shape falls outside the die bounds.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[RSZ-0020] found 2 floating nets.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[RSZ-0062] Unable to repair all setup violations.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[RSZ-0062] Unable to repair all setup violations.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VPWR has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[GRT-0041] Net VGND has wires/vias outside die area.
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2379/A in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2411/A in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2520/A in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2522/A in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2485/A in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _5045_/Q in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin _2327_/B2 in net U_rf0.rd\[10\]\[15\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2347/A in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2355/A in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2418/A in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2370/A in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2320/A in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _5031_/Q in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin _2270_/A1 in net U_rf0.rd\[10\]\[1\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2392/A in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2373/A in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _5051_/Q in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin _2632_/B2 in net U_rf0.rd\[10\]\[21\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2332/A in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2349/A in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2339/A in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2393/A in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2327/A in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2319/A in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2446/A in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2341/A in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2502/A in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2366/A in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2342/A in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2356/A in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2348/A in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2328/A in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2345/A in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2318/A in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2336/A in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin hold2364/A in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _2233_/A2 in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2377/A in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2330/A in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2335/A in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _4817_/Q in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin _2317_/A1 in net U_rf0.rd\[1\]\[11\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2385/A in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _2404_/A2 in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2325/A in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2369/A in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2346/A in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[EST-0026] Missing route to pin hold2367/A in net U_rf0.rd\[1\]\[16\].
+[EST-0026] message limit (1000) reached. This message will no longer print.
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
+Setup violations found in the following corners:
+* max_ss_100C_1v60
+* min_ss_100C_1v60
+* nom_ss_100C_1v60

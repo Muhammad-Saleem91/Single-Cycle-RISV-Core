@@ -1,0 +1,1781 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/ms-dev/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check3/42-openroad-repairantennas/1-openroad-diodeinsertion/topmodule.odb'…
+Reading design constraints file at '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/src/impl.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 2
+[INFO] Setting input delay to: 2
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to met5. 
++ global_route -congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[INFO GRT-0004] Blockages: 11475
+[INFO GRT-0019] Found 96 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 17
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      26076         17414          33.22%
+met2       Vertical        26462         17628          33.38%
+met3       Horizontal      18936         12921          31.76%
+met4       Vertical        12814          7740          39.60%
+met5       Horizontal       3182          1677          47.30%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0102] Start extra iteration 2/50
+[INFO GRT-0102] Start extra iteration 3/50
+[INFO GRT-0102] Start extra iteration 4/50
+[INFO GRT-0197] Via related to pin nodes: 27317
+[INFO GRT-0198] Via related Steiner nodes: 751
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 35158
+[INFO GRT-0112] Final usage 3D: 127378
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             17414          8634           49.58%             0 /  0 /  0
+met2             17628         10261           58.21%             0 /  0 /  0
+met3             12921          1871           14.48%             0 /  0 /  0
+met4              7740          1107           14.30%             0 /  0 /  0
+met5              1677            31            1.85%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            57380         21904           38.17%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 233075 um
+[INFO GRT-0014] Routed nets: 4617
+[INFO GRT-0303] Global routing runtime = 00:00:06
++ repair_timing -verbose -setup -setup_margin 0.025000000000000001387778780781445675529539585113525390625 -max_buffer_percent 50
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 663 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 663 out of 663 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -4.937 |    -2389.3 |    663 | result[31]
+       10 |       0 |       0 |        1 |      0 |     8 |    +0.0% |   -4.936 |    -2379.1 |    663 | result[30]
+       20 |       0 |       1 |        1 |      0 |    17 |    +0.0% |   -5.009 |    -2394.7 |    663 | result[31]
+       30 |       0 |       5 |        1 |      0 |    23 |    +0.1% |   -5.161 |    -2396.4 |    663 | result[31]
+       35 |       0 |       0 |        1 |      0 |     9 |    +0.0% |   -4.878 |    -2378.8 |    663 | result[31]
+       40 |       0 |       3 |        1 |      0 |    10 |    +0.0% |   -4.881 |    -2378.9 |    663 | result[31]
+       50 |       0 |      10 |        2 |      0 |    12 |    +0.1% |   -4.828 |    -2362.5 |    663 | result[31]
+       60 |       0 |      13 |        3 |      0 |    18 |    +0.1% |   -4.837 |    -2359.7 |    663 | result[31]
+       61 |       0 |      12 |        3 |      0 |    15 |    +0.1% |   -4.828 |    -2358.2 |    663 | result[31]
+       68 |       0 |      14 |        3 |      0 |    15 |    +0.2% |   -4.817 |    -2356.9 |    663 | result[31]
+       70 |       0 |      15 |        3 |      0 |    15 |    +0.2% |   -4.844 |    -2356.9 |    663 | result[31]
+       77 |       1 |      18 |        4 |      0 |    16 |    +0.2% |   -4.814 |    -2356.8 |    663 | result[31]
+       80 |       1 |      19 |        4 |      0 |    17 |    +0.2% |   -4.819 |    -2356.8 |    663 | result[31]
+       87 |       2 |      21 |        5 |      0 |    18 |    +0.2% |   -4.812 |    -2356.4 |    663 | result[31]
+       90 |       2 |      21 |        6 |      0 |    19 |    +0.2% |   -4.812 |    -2356.4 |    663 | result[31]
+       91 |       2 |      21 |        5 |      0 |    18 |    +0.2% |   -4.812 |    -2356.4 |    663 | result[31]
+      100 |       2 |      28 |        5 |      0 |    19 |    +0.2% |   -4.815 |    -2356.3 |    663 | result[31]
+      110 |       2 |      35 |        7 |      0 |    20 |    +0.3% |   -4.824 |    -2357.0 |    663 | result[31]
+      115 |       2 |      33 |        6 |      0 |    20 |    +0.3% |   -4.812 |    -2356.1 |    663 | result[31]
+      120 |       2 |      34 |        6 |      0 |    23 |    +0.3% |   -4.812 |    -2380.4 |    663 | result[31]
+      130 |       2 |      40 |        6 |      1 |    26 |    +0.3% |   -4.822 |    -2191.7 |    663 | result[31]
+      140 |       2 |      47 |        7 |      1 |    28 |    +0.4% |   -4.822 |    -2175.6 |    663 | result[31]
+      150 |       2 |      55 |        7 |      1 |    30 |    +0.4% |   -4.829 |    -2077.1 |    663 | result[31]
+      160 |       2 |      63 |        8 |      1 |    31 |    +0.5% |   -4.829 |    -2077.7 |    663 | result[31]
+      169 |       2 |      34 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2348.2 |    663 | result[31]
+      170 |       2 |      34 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2348.2 |    663 | result[31]
+      180 |       2 |      42 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2177.3 |    663 | result[31]
+      190 |       2 |      52 |        7 |      1 |    22 |    +0.4% |   -4.829 |    -2066.2 |    663 | result[31]
+      200 |       2 |      61 |        7 |      1 |    23 |    +0.5% |   -4.829 |    -2021.4 |    663 | result[31]
+      210 |       2 |      69 |        7 |      1 |    25 |    +0.5% |   -4.829 |    -1995.5 |    663 | result[31]
+      220 |       2 |      77 |        7 |      1 |    27 |    +0.6% |   -4.829 |    -1977.2 |    663 | result[31]
+      221 |       2 |      35 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2348.0 |    663 | result[31]
+      230 |       2 |      41 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2179.0 |    663 | result[31]
+      240 |       2 |      51 |        7 |      1 |    22 |    +0.4% |   -4.829 |    -2077.5 |    663 | result[31]
+      250 |       2 |      61 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2027.2 |    663 | result[31]
+      260 |       2 |      71 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2001.6 |    663 | result[31]
+      270 |       2 |      80 |        7 |      1 |    23 |    +0.6% |   -4.829 |    -2004.5 |    663 | result[31]
+      272 |       2 |      35 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2348.1 |    663 | result[31]
+      280 |       2 |      41 |        6 |      1 |    22 |    +0.3% |   -4.822 |    -2186.2 |    663 | result[31]
+      290 |       2 |      50 |        7 |      1 |    22 |    +0.4% |   -4.829 |    -2085.5 |    663 | result[31]
+      300 |       2 |      60 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2027.3 |    663 | result[31]
+      310 |       2 |      70 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2001.8 |    663 | result[31]
+      320 |       2 |      80 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -1979.5 |    663 | result[31]
+      323 |       2 |      35 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2348.0 |    663 | result[31]
+      330 |       2 |      41 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2347.4 |    663 | result[31]
+      340 |       2 |      50 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2191.6 |    663 | result[31]
+      350 |       2 |      58 |        8 |      1 |    23 |    +0.4% |   -4.822 |    -2187.8 |    663 | result[31]
+      360 |       2 |      68 |        8 |      1 |    23 |    +0.5% |   -4.829 |    -2095.7 |    663 | result[31]
+      370 |       2 |      76 |        8 |      1 |    25 |    +0.6% |   -4.829 |    -2076.8 |    663 | result[31]
+      380 |       2 |      85 |        9 |      1 |    25 |    +0.6% |   -4.829 |    -2072.1 |    663 | result[31]
+      380 |       2 |      41 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2347.5 |    663 | result[31]
+      390 |       2 |      49 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2191.7 |    663 | result[31]
+      400 |       2 |      58 |       10 |      1 |    22 |    +0.5% |   -4.822 |    -2183.6 |    663 | result[31]
+      410 |       2 |      67 |       11 |      1 |    22 |    +0.5% |   -4.829 |    -2097.9 |    663 | result[31]
+      420 |       2 |      73 |       16 |      1 |    23 |    +0.6% |   -4.829 |    -2098.2 |    663 | result[31]
+      430 |       2 |      80 |       22 |      1 |    24 |    +0.8% |   -4.828 |    -2102.2 |    663 | result[31]
+      432 |       2 |      42 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.2 |    663 | result[31]
+      440 |       2 |      48 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2333.5 |    663 | result[31]
+      450 |       2 |      57 |       10 |      1 |    22 |    +0.5% |   -4.822 |    -2195.9 |    663 | result[31]
+      460 |       2 |      67 |       10 |      1 |    22 |    +0.5% |   -4.829 |    -2097.3 |    663 | result[31]
+      470 |       2 |      74 |       15 |      1 |    22 |    +0.6% |   -4.829 |    -2098.1 |    663 | result[31]
+      480 |       2 |      81 |       20 |      1 |    22 |    +0.7% |   -4.828 |    -2101.6 |    663 | result[31]
+      483 |       2 |      42 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.2 |    663 | result[31]
+      490 |       2 |      47 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2346.1 |    663 | result[31]
+      500 |       2 |      56 |       10 |      1 |    22 |    +0.5% |   -4.822 |    -2190.2 |    663 | result[31]
+      510 |       2 |      66 |       10 |      1 |    22 |    +0.5% |   -4.829 |    -2107.2 |    663 | result[31]
+      520 |       2 |      73 |       15 |      1 |    22 |    +0.6% |   -4.829 |    -2098.2 |    663 | result[31]
+      530 |       2 |      80 |       20 |      1 |    22 |    +0.7% |   -4.828 |    -2101.8 |    663 | result[31]
+      534 |       2 |      42 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.2 |    663 | result[31]
+      540 |       2 |      46 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2346.1 |    663 | result[31]
+      550 |       2 |      55 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2168.9 |    663 | result[31]
+      560 |       2 |      65 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2028.1 |    663 | result[31]
+      570 |       2 |      73 |        9 |      1 |    23 |    +0.6% |   -4.829 |    -2024.2 |    663 | result[31]
+      580 |       2 |      83 |        9 |      1 |    23 |    +0.6% |   -4.829 |    -2002.1 |    663 | result[31]
+      585 |       2 |      42 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.2 |    663 | result[31]
+      590 |       2 |      45 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2337.2 |    663 | result[31]
+      600 |       2 |      54 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2179.5 |    663 | result[31]
+      610 |       2 |      64 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2037.2 |    663 | result[31]
+      620 |       2 |      74 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2025.7 |    663 | result[31]
+      630 |       2 |      84 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2000.5 |    663 | result[31]
+      637 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+      640 |       2 |      44 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2340.5 |    663 | result[31]
+      650 |       2 |      53 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2172.0 |    663 | result[31]
+      660 |       2 |      63 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2051.8 |    663 | result[31]
+      670 |       2 |      72 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2026.5 |    663 | result[31]
+      680 |       2 |      82 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2000.9 |    663 | result[31]
+      688 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.6 |    663 | result[31]
+      690 |       2 |      43 |        6 |      1 |    22 |    +0.3% |   -4.822 |    -2340.5 |    663 | result[31]
+      700 |       2 |      52 |        8 |      1 |    22 |    +0.4% |   -4.822 |    -2192.8 |    663 | result[31]
+      710 |       2 |      61 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2150.0 |    663 | result[31]
+      720 |       2 |      71 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2028.0 |    663 | result[31]
+      730 |       2 |      81 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2005.8 |    663 | result[31]
+      739 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+      740 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+      750 |       2 |      51 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2176.8 |    663 | result[31]
+      760 |       2 |      61 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2064.9 |    663 | result[31]
+      770 |       2 |      70 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2027.9 |    663 | result[31]
+      780 |       2 |      79 |        9 |      1 |    23 |    +0.6% |   -4.829 |    -2006.7 |    663 | result[31]
+      790 |       2 |      89 |        9 |      1 |    23 |    +0.7% |   -4.829 |    -1981.7 |    663 | result[31]
+      790 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.6 |    663 | result[31]
+      800 |       2 |      50 |        8 |      1 |    22 |    +0.4% |   -4.822 |    -2338.7 |    663 | result[31]
+      810 |       2 |      59 |        9 |      1 |    22 |    +0.5% |   -4.822 |    -2169.3 |    663 | result[31]
+      820 |       2 |      69 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2028.0 |    663 | result[31]
+      830 |       2 |      79 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2006.5 |    663 | result[31]
+      840 |       2 |      89 |        9 |      1 |    22 |    +0.7% |   -4.829 |    -1981.6 |    663 | result[31]
+      841 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.6 |    663 | result[31]
+      850 |       2 |      50 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2187.9 |    663 | result[31]
+      860 |       2 |      59 |        7 |      1 |    22 |    +0.4% |   -4.829 |    -2148.3 |    663 | result[31]
+      870 |       2 |      69 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2028.7 |    663 | result[31]
+      880 |       2 |      79 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2014.0 |    663 | result[31]
+      890 |       2 |      89 |        7 |      1 |    22 |    +0.7% |   -4.829 |    -1989.0 |    663 | result[31]
+      892 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+      900 |       2 |      49 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2192.2 |    663 | result[31]
+      910 |       2 |      58 |        7 |      1 |    22 |    +0.4% |   -4.829 |    -2149.8 |    663 | result[31]
+      920 |       2 |      68 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2028.4 |    663 | result[31]
+      930 |       2 |      78 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2006.1 |    663 | result[31]
+      940 |       2 |      88 |        7 |      1 |    22 |    +0.7% |   -4.829 |    -1988.6 |    663 | result[31]
+      943 |       2 |      43 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+      950 |       2 |      48 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2346.6 |    663 | result[31]
+      960 |       2 |      57 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2169.3 |    663 | result[31]
+      970 |       2 |      67 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2028.5 |    663 | result[31]
+      980 |       2 |      77 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2018.7 |    663 | result[31]
+      990 |       2 |      86 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -1995.5 |    663 | result[31]
+      995 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.4 |    663 | result[31]
+     1000 |       2 |      47 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2342.0 |    663 | result[31]
+     1010 |       2 |      55 |       10 |      1 |    22 |    +0.5% |   -4.822 |    -2194.4 |    663 | result[31]
+     1020 |       2 |      64 |       11 |      1 |    22 |    +0.5% |   -4.829 |    -2091.7 |    663 | result[31]
+     1030 |       2 |      74 |       11 |      1 |    22 |    +0.6% |   -4.829 |    -2034.8 |    663 | result[31]
+     1040 |       2 |      84 |       11 |      1 |    22 |    +0.6% |   -4.829 |    -2008.9 |    663 | result[31]
+     1046 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1050 |       2 |      46 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2337.1 |    663 | result[31]
+     1060 |       2 |      55 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2179.0 |    663 | result[31]
+     1070 |       2 |      65 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2036.8 |    663 | result[31]
+     1080 |       2 |      74 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2025.6 |    663 | result[31]
+     1090 |       2 |      84 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2000.5 |    663 | result[31]
+     1097 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1100 |       2 |      45 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2340.4 |    663 | result[31]
+     1110 |       2 |      54 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2172.4 |    663 | result[31]
+     1120 |       2 |      64 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2068.0 |    663 | result[31]
+     1130 |       2 |      74 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2031.8 |    663 | result[31]
+     1140 |       2 |      84 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2006.2 |    663 | result[31]
+     1148 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1150 |       2 |      45 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2350.5 |    663 | result[31]
+     1160 |       2 |      53 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2174.2 |    663 | result[31]
+     1170 |       2 |      63 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2064.7 |    663 | result[31]
+     1180 |       2 |      72 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2033.9 |    663 | result[31]
+     1190 |       2 |      82 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2001.1 |    663 | result[31]
+     1199 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1200 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1200 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1210 |       2 |      50 |       10 |      1 |    22 |    +0.4% |   -4.822 |    -2345.8 |    663 | result[31]
+     1220 |       2 |      59 |       11 |      1 |    22 |    +0.5% |   -4.822 |    -2171.9 |    663 | result[31]
+     1230 |       2 |      69 |       11 |      1 |    22 |    +0.5% |   -4.829 |    -2035.1 |    663 | result[31]
+     1240 |       2 |      79 |       11 |      1 |    22 |    +0.6% |   -4.829 |    -2027.3 |    663 | result[31]
+     1250 |       2 |      89 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -2005.0 |    663 | result[31]
+     1251 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1260 |       2 |      51 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2186.3 |    663 | result[31]
+     1270 |       2 |      60 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2085.4 |    663 | result[31]
+     1280 |       2 |      69 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2032.9 |    663 | result[31]
+     1290 |       2 |      79 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2008.7 |    663 | result[31]
+     1300 |       2 |      89 |        9 |      1 |    22 |    +0.7% |   -4.829 |    -1983.8 |    663 | result[31]
+     1302 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1310 |       2 |      50 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2192.1 |    663 | result[31]
+     1320 |       2 |      59 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2149.7 |    663 | result[31]
+     1330 |       2 |      68 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2031.6 |    663 | result[31]
+     1340 |       2 |      78 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2013.8 |    663 | result[31]
+     1350 |       2 |      87 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -2012.3 |    663 | result[31]
+     1353 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1360 |       2 |      49 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2334.0 |    663 | result[31]
+     1370 |       2 |      58 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2157.4 |    663 | result[31]
+     1380 |       2 |      68 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2028.5 |    663 | result[31]
+     1390 |       2 |      78 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2006.3 |    663 | result[31]
+     1400 |       2 |      88 |        7 |      1 |    22 |    +0.7% |   -4.829 |    -1988.8 |    663 | result[31]
+     1400 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1410 |       2 |      51 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2179.0 |    663 | result[31]
+     1420 |       2 |      61 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2077.1 |    663 | result[31]
+     1430 |       2 |      71 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2026.2 |    663 | result[31]
+     1440 |       2 |      80 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2006.5 |    663 | result[31]
+     1450 |       2 |      89 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -1998.9 |    663 | result[31]
+     1451 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1460 |       2 |      51 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2186.3 |    663 | result[31]
+     1470 |       2 |      60 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2085.5 |    663 | result[31]
+     1480 |       2 |      70 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2027.2 |    663 | result[31]
+     1490 |       2 |      80 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2001.6 |    663 | result[31]
+     1500 |       2 |      90 |        7 |      1 |    22 |    +0.7% |   -4.829 |    -1985.6 |    663 | result[31]
+     1502 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1510 |       2 |      50 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2191.8 |    663 | result[31]
+     1520 |       2 |      60 |        6 |      1 |    22 |    +0.5% |   -4.829 |    -2102.5 |    663 | result[31]
+     1530 |       2 |      69 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2075.1 |    663 | result[31]
+     1540 |       2 |      78 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2115.3 |    663 | result[31]
+     1543 |       2 |      44 |        6 |      0 |    22 |    +0.3% |   -4.812 |    -2350.5 |    663 | result[31]
+     1550 |       2 |      48 |        8 |      1 |    22 |    +0.4% |   -4.822 |    -2341.9 |    663 | result[31]
+     1560 |       2 |      56 |       11 |      1 |    22 |    +0.5% |   -4.822 |    -2185.8 |    663 | result[31]
+     1570 |       2 |      66 |       11 |      1 |    22 |    +0.5% |   -4.829 |    -2073.0 |    663 | result[31]
+     1580 |       2 |      76 |       11 |      1 |    22 |    +0.6% |   -4.829 |    -2034.0 |    663 | result[31]
+     1590 |       2 |      86 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -2008.6 |    663 | result[31]
+     1596 |       2 |      46 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1600 |       2 |      48 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2342.0 |    663 | result[31]
+     1600 |       2 |      46 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1610 |       2 |      53 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2184.1 |    663 | result[31]
+     1620 |       2 |      63 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2081.5 |    663 | result[31]
+     1630 |       2 |      72 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2027.7 |    663 | result[31]
+     1640 |       2 |      82 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2005.5 |    663 | result[31]
+     1650 |       2 |      91 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -1996.4 |    663 | result[31]
+     1651 |       2 |      46 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1660 |       2 |      53 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2191.4 |    663 | result[31]
+     1670 |       2 |      62 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2090.5 |    663 | result[31]
+     1680 |       2 |      71 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2027.9 |    663 | result[31]
+     1690 |       2 |      81 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2006.4 |    663 | result[31]
+     1700 |       2 |      91 |        9 |      1 |    22 |    +0.7% |   -4.829 |    -1981.5 |    663 | result[31]
+     1702 |       2 |      46 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1710 |       2 |      52 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2197.6 |    663 | result[31]
+     1720 |       2 |      61 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2154.7 |    663 | result[31]
+     1730 |       2 |      71 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2033.0 |    663 | result[31]
+     1740 |       2 |      80 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2013.8 |    663 | result[31]
+     1750 |       2 |      90 |        9 |      1 |    22 |    +0.7% |   -4.829 |    -1983.9 |    663 | result[31]
+     1754 |       2 |      47 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1760 |       2 |      50 |        8 |      1 |    22 |    +0.4% |   -4.822 |    -2336.7 |    663 | result[31]
+     1770 |       2 |      58 |       11 |      1 |    22 |    +0.5% |   -4.822 |    -2182.6 |    663 | result[31]
+     1780 |       2 |      68 |       11 |      1 |    22 |    +0.6% |   -4.829 |    -2072.2 |    663 | result[31]
+     1790 |       2 |      78 |       11 |      1 |    22 |    +0.6% |   -4.829 |    -2033.8 |    663 | result[31]
+     1800 |       2 |      88 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -2008.5 |    663 | result[31]
+     1800 |       2 |      47 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.7 |    663 | result[31]
+     1810 |       2 |      54 |        7 |      1 |    22 |    +0.4% |   -4.822 |    -2184.2 |    663 | result[31]
+     1820 |       2 |      64 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2082.2 |    663 | result[31]
+     1830 |       2 |      73 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2027.9 |    663 | result[31]
+     1840 |       2 |      83 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2005.6 |    663 | result[31]
+     1850 |       2 |      92 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -1996.5 |    663 | result[31]
+     1851 |       2 |      47 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1860 |       2 |      54 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2193.1 |    663 | result[31]
+     1870 |       2 |      63 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2153.0 |    663 | result[31]
+     1880 |       2 |      73 |        7 |      1 |    22 |    +0.6% |   -4.829 |    -2033.1 |    663 | result[31]
+     1890 |       2 |      82 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2013.9 |    663 | result[31]
+     1900 |       2 |      92 |        9 |      1 |    22 |    +0.7% |   -4.829 |    -1988.9 |    663 | result[31]
+     1902 |       2 |      47 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1910 |       2 |      53 |        6 |      1 |    22 |    +0.4% |   -4.822 |    -2191.6 |    663 | result[31]
+     1920 |       2 |      62 |        7 |      1 |    22 |    +0.5% |   -4.829 |    -2090.1 |    663 | result[31]
+     1930 |       2 |      71 |        9 |      1 |    22 |    +0.5% |   -4.829 |    -2028.1 |    663 | result[31]
+     1940 |       2 |      81 |        9 |      1 |    22 |    +0.6% |   -4.829 |    -2008.7 |    663 | result[31]
+     1950 |       2 |      90 |       11 |      1 |    22 |    +0.7% |   -4.829 |    -2007.1 |    663 | result[31]
+     1953 |       2 |      47 |        6 |      0 |    22 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1958 |       2 |      49 |        6 |      0 |    23 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     1960 |       2 |      49 |        6 |      1 |    23 |    +0.4% |   -4.822 |    -2345.5 |    663 | result[31]
+     1970 |       2 |      57 |        9 |      1 |    23 |    +0.5% |   -4.822 |    -2179.5 |    663 | result[31]
+     1980 |       2 |      67 |        9 |      1 |    23 |    +0.5% |   -4.829 |    -2077.6 |    663 | result[31]
+     1990 |       2 |      77 |        9 |      1 |    23 |    +0.6% |   -4.829 |    -2026.5 |    663 | result[31]
+     2000 |       2 |      86 |       11 |      1 |    23 |    +0.7% |   -4.829 |    -2014.3 |    663 | result[31]
+     2000 |       2 |      49 |        6 |      0 |    23 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     2010 |       2 |      56 |        7 |      1 |    23 |    +0.5% |   -4.822 |    -2182.8 |    663 | result[31]
+     2020 |       2 |      66 |        7 |      1 |    23 |    +0.5% |   -4.829 |    -2070.8 |    663 | result[31]
+     2030 |       2 |      76 |        7 |      1 |    23 |    +0.6% |   -4.829 |    -2030.8 |    663 | result[31]
+     2040 |       2 |      85 |        9 |      1 |    23 |    +0.7% |   -4.829 |    -2005.7 |    663 | result[31]
+     2050 |       2 |      94 |       11 |      1 |    23 |    +0.7% |   -4.829 |    -1991.6 |    663 | result[31]
+     2051 |       2 |      49 |        6 |      0 |    23 |    +0.4% |   -4.812 |    -2355.6 |    663 | result[31]
+     2060 |       2 |      54 |        8 |      0 |    24 |    +0.4% |   -4.843 |    -2357.0 |    663 | result[31]
+     2070 |       2 |      60 |       12 |      0 |    24 |    +0.5% |   -4.811 |    -2361.0 |    663 | result[31]
+     2078 |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    663 | result[31]
+     2080 |       2 |      53 |        8 |      1 |    23 |    +0.4% |   -4.822 |    -2346.6 |    663 | result[31]
+     2090 |       2 |      62 |        9 |      1 |    23 |    +0.5% |   -4.822 |    -2180.6 |    663 | result[31]
+     2100 |       2 |      72 |        9 |      1 |    23 |    +0.6% |   -4.828 |    -2071.6 |    663 | result[31]
+     2100 |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    663 | result[31]
+    2100* |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    664 | result[31]
+    2101* |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    664 | result[31]
+    2102* |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    664 | result[31]
+    2103* |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    664 | result[31]
+    2104* |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    664 | result[31]
+    2105* |       2 |      53 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2356.7 |    664 | result[31]
+    2107* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2108* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2109* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2110* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2110* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2111* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2112* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2113* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2114* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2115* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2116* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2117* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2118* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2119* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2120* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2120* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2121* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2122* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2123* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2124* |       2 |      54 |        8 |      0 |    23 |    +0.4% |   -4.811 |    -2353.1 |    664 | result[31]
+    2126* |       2 |      55 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2353.1 |    664 | result[31]
+    2130* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2130* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2131* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2132* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2133* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2134* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2135* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2136* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2137* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2138* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2139* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2140* |       2 |      58 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.3 |    664 | result[31]
+    2142* |       2 |      60 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.1 |    664 | result[31]
+    2143* |       2 |      60 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.1 |    664 | result[31]
+    2145* |       2 |      61 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.0 |    664 | result[31]
+    2146* |       2 |      61 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2340.0 |    664 | result[31]
+    2148* |       2 |      62 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2339.9 |    664 | result[31]
+    2149* |       2 |      62 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2339.9 |    664 | result[31]
+    2150* |       2 |      62 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2339.9 |    664 | result[31]
+    2150* |       2 |      62 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2339.9 |    664 | result[31]
+    2151* |       2 |      62 |        8 |      0 |    23 |    +0.5% |   -4.811 |    -2339.9 |    664 | result[31]
+    2158* |       2 |      67 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.7 |    664 | result[31]
+    2159* |       2 |      67 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.7 |    664 | result[31]
+    2160* |       2 |      67 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.7 |    664 | result[31]
+    2161* |       2 |      68 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.6 |    664 | result[31]
+    2162* |       2 |      68 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.6 |    664 | result[31]
+    2164* |       2 |      69 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.6 |    664 | result[31]
+    2165* |       2 |      69 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.6 |    664 | result[31]
+    2167* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2168* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2169* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2170* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2170* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2171* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2172* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2173* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2174* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2175* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2176* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2177* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2178* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2179* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2180* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2180* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2181* |       2 |      70 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.5 |    664 | result[31]
+    2183* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2184* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2185* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2186* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2187* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2188* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2189* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2190* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2190* |       2 |      71 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2192* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2193* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2194* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2195* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2196* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2197* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2198* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2199* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2200* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2201* |       2 |      72 |        8 |      0 |    24 |    +0.5% |   -4.811 |    -2324.4 |    664 | result[31]
+    2204* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2205* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2206* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2207* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2208* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2209* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2210* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2210* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2211* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2212* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2213* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2214* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2215* |       2 |      74 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.5 |    664 | result[31]
+    2217* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2218* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2219* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2220* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2220* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2221* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2222* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2223* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2224* |       2 |      75 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2226* |       2 |      76 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2227* |       2 |      76 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2323.3 |    664 | result[31]
+    2230* |       2 |      78 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.2 |    664 | result[31]
+    2230* |       2 |      78 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.2 |    664 | result[31]
+    2231* |       2 |      78 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.2 |    664 | result[31]
+    2232* |       2 |      78 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.2 |    664 | result[31]
+    2234* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2235* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2236* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2237* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2238* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2239* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2240* |       2 |      79 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2322.0 |    664 | result[31]
+    2241* |       2 |      80 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.9 |    664 | result[31]
+    2242* |       2 |      80 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.9 |    664 | result[31]
+    2243* |       2 |      80 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.9 |    664 | result[31]
+    2244* |       2 |      80 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.9 |    664 | result[31]
+    2245* |       2 |      80 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.9 |    664 | result[31]
+    2246* |       2 |      80 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.9 |    664 | result[31]
+    2248* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2249* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2250* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2250* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2251* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2252* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2253* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2254* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2255* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2256* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2257* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2258* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2259* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2260* |       2 |      81 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.8 |    664 | result[31]
+    2261* |       2 |      82 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.6 |    664 | result[31]
+    2262* |       2 |      82 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.6 |    664 | result[31]
+    2263* |       2 |      82 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.6 |    664 | result[31]
+    2264* |       2 |      82 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.6 |    664 | result[31]
+    2265* |       2 |      82 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.6 |    664 | result[31]
+    2266* |       2 |      82 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.6 |    664 | result[31]
+    2268* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2269* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2270* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2270* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2271* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2272* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2273* |       2 |      83 |        8 |      0 |    24 |    +0.6% |   -4.811 |    -2321.5 |    664 | result[31]
+    2278* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2279* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2280* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2280* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2281* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2282* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2283* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2284* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2285* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2286* |       2 |      86 |        8 |      0 |    25 |    +0.6% |   -4.811 |    -2319.6 |    664 | result[31]
+    2290* |       2 |      88 |        8 |      0 |    26 |    +0.6% |   -4.811 |    -2318.3 |    664 | result[31]
+    2290* |       2 |      88 |        8 |      0 |    26 |    +0.6% |   -4.811 |    -2318.3 |    664 | result[31]
+    2291* |       2 |      88 |        8 |      0 |    26 |    +0.6% |   -4.811 |    -2318.3 |    664 | result[31]
+    2294* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    2295* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    2296* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    2297* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    2298* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    2299* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    2300* |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+    final |       2 |      90 |        8 |      0 |    26 |    +0.7% |   -4.811 |    -2317.4 |    664 | result[31]
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 2 buffers.
+[INFO RSZ-0040] Inserted 8 buffers.
+[INFO RSZ-0051] Resized 90 instances: 90 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 26 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
++ repair_timing -verbose -hold -setup_margin 0.025000000000000001387778780781445675529539585113525390625 -hold_margin 0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent 50
+[INFO RSZ-0033] No hold violations found.
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement        303.4 u
+average displacement        0.1 u
+max displacement           13.6 u
+original HPWL          132122.4 u
+legalized HPWL         132313.9 u
+delta HPWL                    0 %
+
+[INFO DPL-0020] Mirrored 1884 instances
+[INFO DPL-0021] HPWL before          132313.9 u
+[INFO DPL-0022] HPWL after           128246.9 u
+[INFO DPL-0023] HPWL delta               -3.1 %
++ global_route -congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VPWR has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[WARNING GRT-0041] Net VGND has wires/vias outside die area.
+[INFO GRT-0004] Blockages: 11480
+[INFO GRT-0019] Found 96 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 17
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      26011         17372          33.21%
+met2       Vertical        26462         17628          33.38%
+met3       Horizontal      18936         12921          31.76%
+met4       Vertical        12814          7740          39.60%
+met5       Horizontal       3182          1677          47.30%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0102] Start extra iteration 2/50
+[INFO GRT-0102] Start extra iteration 3/50
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2794/A in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _5030_/Q in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin _2239_/A1 in net U_rf0.rd\[10\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2745/A in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _5040_/Q in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/B2 in net U_rf0.rd\[10\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2840/A in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _5041_/Q in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin _2318_/A1 in net U_rf0.rd\[10\]\[11\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2737/A in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _5042_/Q in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin _2405_/A1 in net U_rf0.rd\[10\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2901/A in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _5043_/Q in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin _2295_/B2 in net U_rf0.rd\[10\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2874/A in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _5044_/Q in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin _2442_/B2 in net U_rf0.rd\[10\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2775/A in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _5046_/Q in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/B2 in net U_rf0.rd\[10\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2757/A in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _5047_/Q in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin _2307_/B2 in net U_rf0.rd\[10\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2773/A in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _5048_/Q in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin _2500_/B2 in net U_rf0.rd\[10\]\[18\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2772/A in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _5049_/Q in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin _2374_/B2 in net U_rf0.rd\[10\]\[19\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2742/A in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _5050_/Q in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin _2361_/B2 in net U_rf0.rd\[10\]\[20\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2768/A in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _5052_/Q in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin _2643_/B2 in net U_rf0.rd\[10\]\[22\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2792/A in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _5053_/Q in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin _2429_/B2 in net U_rf0.rd\[10\]\[23\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2782/A in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _5054_/Q in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin _2350_/B2 in net U_rf0.rd\[10\]\[24\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2751/A in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _5055_/Q in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin _2572_/B2 in net U_rf0.rd\[10\]\[25\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2764/A in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _5056_/Q in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin _2339_/B2 in net U_rf0.rd\[10\]\[26\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2787/A in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _5057_/Q in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin _2511_/B2 in net U_rf0.rd\[10\]\[27\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2871/A in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _5058_/Q in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin _2619_/B2 in net U_rf0.rd\[10\]\[28\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2784/A in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _5059_/Q in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin _2584_/B2 in net U_rf0.rd\[10\]\[29\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2842/A in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _5032_/Q in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin _2539_/A1 in net U_rf0.rd\[10\]\[2\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2758/A in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _5060_/Q in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin _2595_/B2 in net U_rf0.rd\[10\]\[30\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2763/A in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _5061_/Q in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin _2527_/B2 in net U_rf0.rd\[10\]\[31\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2885/A in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _5033_/Q in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin _2603_/A1 in net U_rf0.rd\[10\]\[3\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2789/A in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _5034_/Q in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin _2562_/A1 in net U_rf0.rd\[10\]\[4\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2766/A in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _5035_/Q in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin _2549_/A1 in net U_rf0.rd\[10\]\[5\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2800/A in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _5036_/Q in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin _2477_/A1 in net U_rf0.rd\[10\]\[6\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2780/A in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _5037_/Q in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin _2391_/A1 in net U_rf0.rd\[10\]\[7\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2853/A in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _5038_/Q in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin _2488_/B2 in net U_rf0.rd\[10\]\[8\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2760/A in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _5039_/Q in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin _2464_/B2 in net U_rf0.rd\[10\]\[9\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2818/A in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _4806_/Q in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin _2233_/A1 in net U_rf0.rd\[1\]\[0\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2771/A in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _4816_/Q in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin _2418_/A1 in net U_rf0.rd\[1\]\[10\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2798/A in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _4818_/Q in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin _2404_/A1 in net U_rf0.rd\[1\]\[12\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2811/A in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _4819_/Q in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin _2294_/A1 in net U_rf0.rd\[1\]\[13\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2759/A in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _4820_/Q in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin _2441_/A1 in net U_rf0.rd\[1\]\[14\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2776/A in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _4821_/Q in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin _2326_/B2 in net U_rf0.rd\[1\]\[15\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2770/A in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _4822_/Q in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin _2452_/A1 in net U_rf0.rd\[1\]\[16\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2786/A in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _4823_/Q in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin _2306_/A1 in net U_rf0.rd\[1\]\[17\].
+[WARNING EST-0026] Missing route to pin hold2747/A in net U_rf0.rd\[1\]\[18\].
+[WARNING EST-0026] message limit (1000) reached. This message will no longer print.
+[INFO GRT-0102] Start extra iteration 4/50
+[INFO GRT-0197] Via related to pin nodes: 26906
+[INFO GRT-0198] Via related Steiner nodes: 728
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 34495
+[INFO GRT-0112] Final usage 3D: 124786
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             17372          8386           48.27%             0 /  0 /  0
+met2             17628         10211           57.92%             0 /  0 /  0
+met3             12921          1531           11.85%             0 /  0 /  0
+met4              7740          1142           14.75%             0 /  0 /  0
+met5              1677            31            1.85%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            57338         21301           37.15%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 226044 um
+[INFO GRT-0014] Routed nets: 4623
+[INFO GRT-0303] Global routing runtime = 00:00:14
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 32 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               212     795.76
+  Tap cell                               1188    1486.43
+  Antenna cell                              6      15.01
+  Clock buffer                            123    1548.99
+  Timing Repair Buffer                   1562   11873.89
+  Inverter                                 51     193.94
+  Clock inverter                           13     191.43
+  Sequential cell                         800   18617.86
+  Multi-Input combinational cell         2112   21944.80
+  Total                                  6067   56668.10
+Writing OpenROAD database to '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check3/43-openroad-resizertimingpostgrt/topmodule.odb'…
+Writing netlist to '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check3/43-openroad-resizertimingpostgrt/topmodule.nl.v'…
+Writing powered netlist to '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check3/43-openroad-resizertimingpostgrt/topmodule.pnl.v'…
+Writing layout to '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check3/43-openroad-resizertimingpostgrt/topmodule.def'…
+Writing timing constraints to '/home/ms-dev/Desktop/ASIC-WORK/single_cycle/runs/check3/43-openroad-resizertimingpostgrt/topmodule.sdc'…
